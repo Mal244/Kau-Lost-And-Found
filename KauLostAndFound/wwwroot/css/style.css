@@ -73,6 +73,11 @@ main {
 label {
   display: block;
   margin-top: 10px;
+
+}
+
+.form-floating > label {
+    margin-top: 0;
 }
 
 input {
