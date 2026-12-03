@@ -1,8 +1,44 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
-}
+@{ ViewData["Title"] = "Home"; }
+<style>.box[id] { scroll-margin-top: 4rem; }</style>
+<div id="top"></div>
+<h1><span id="greeting"></span>! Welcome to KAU Lost and Found</h1>
+    <button type="button" class="btn" onclick="changeLogo()">Switch logo</button>
+    <p>Lost something at KAU? Check where it was last seen, or help a classmate find something you picked up.</p>
+    <p>
+      <a href="#problem">The problem</a> |
+      <a href="#how">How it works</a> |
+      <a href="#benefits">Benefits</a> |
+      <a href="#recent">Recent items</a>
+    </p>
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+    <article class="box" id="problem">
+      <h2>The problem</h2>
+      <p>If you leave your wallet in the library, you might check the front desk while the student who found it posts in a class chat. A campus-wide list gives you both one place to look.</p>
+    </article>
+
+    <section class="box" id="how">
+      <h2>How it works</h2>
+      <ol>
+        <li><a asp-area="Identity" asp-page="/Account/Register">Create an account</a> or <a asp-area="Identity" asp-page="/Account/Login">log in</a>.</li>
+        <li>Describe the item and where you lost or found it.</li>
+        <li>Look for a matching report and confirm a detail before arranging a handover.</li>
+      </ol>
+    </section>
+
+    <section class="box" id="benefits">
+      <h2>Benefits</h2>
+      <ul>
+        <li>Reports reach students outside your own class.</li>
+        <li>Locations and dates help you narrow down possible matches.</li>
+        <li>Finders can describe an item without sharing private details from a student ID.</li>
+      </ul>
+    </section>
+
+    
+
+    <section class="box" id="recent">
+      <h2>Recent items</h2>
+      <p>Browse or report found items on the <a asp-controller="Items" asp-action="Index">Items page</a>.</p>
+      <p style="margin-bottom: 0"><a href="#top">Back to top</a></p>
+    </section>
+<script src="~/js/home.js"></script>
