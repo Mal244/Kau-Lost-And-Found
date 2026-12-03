@@ -1,0 +1,23 @@
+@model KauLostAndFound.Models.Item
+@{ ViewData["Title"] = "Edit Item"; }
+<h1>Edit Item</h1>
+<form asp-action="Edit" method="post" asp-route-id="@Model.Id">
+    <div asp-validation-summary="ModelOnly"></div>
+    <div class="mb-3">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Location"></label>
+        <input asp-for="Location" class="form-control" />
+        <span asp-validation-for="Location" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="DateFound"></label>
+        <input asp-for="DateFound" class="form-control" />
+        <span asp-validation-for="DateFound" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>
+<p><a asp-action="Index">Back to list</a></p>

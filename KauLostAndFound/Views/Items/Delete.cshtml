@@ -1,0 +1,12 @@
+@model KauLostAndFound.Models.Item
+@{ ViewData["Title"] = "Delete Item"; }
+<h1>Delete Item</h1>
+<dl>
+    <dt>Name</dt><dd>@Model.Name</dd>
+    <dt>Location</dt><dd>@Model.Location</dd>
+    <dt>Date found</dt><dd>@Model.DateFound.ToString("yyyy-MM-dd")</dd>
+</dl>
+<form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+    <button type="submit" class="btn btn-danger">Confirm delete</button>
+</form>
+<p><a asp-action="Index">Back to list</a></p>

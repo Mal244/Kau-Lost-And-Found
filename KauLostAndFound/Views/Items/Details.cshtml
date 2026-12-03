@@ -1,0 +1,9 @@
+@model KauLostAndFound.Models.Item
+@{ ViewData["Title"] = "Details Item"; }
+<h1>Details Item</h1>
+<dl>
+    <dt>Name</dt><dd>@Model.Name</dd>
+    <dt>Location</dt><dd>@Model.Location</dd>
+    <dt>Date found</dt><dd>@Model.DateFound.ToString("yyyy-MM-dd")</dd>
+</dl>
+<p><a asp-action="Index">Back to list</a></p>
